@@ -1,6 +1,6 @@
 # Landing — David Rodrigues
 
-Landing page comercial de David Rodrigues de Sousa. O site apresenta produtos digitais e soluções com software, inteligência artificial e automação.
+Landing page comercial de David Rodrigues de Sousa. O site apresenta serviços de automação, inteligência artificial e integração entre sistemas para empresas.
 
 ## Acesso
 
@@ -10,15 +10,11 @@ Landing page comercial de David Rodrigues de Sousa. O site apresenta produtos di
 
 ## Conteúdo
 
-- Sapientia, plataforma de estudos para concursos (https://sapientia.davidrodrigues.dev.br): simulados, flashcards e desempenho
-- CRM com WhatsApp e IA: funil, etiquetas, follow-up e atendimento humano
-- Gestão financeira: despesas, cartões, parcelamentos, metas e dashboards
-- Malassombro, jogo de ação inspirado no folclore brasileiro, jogável no navegador (https://malassombro.davidrodrigues.dev.br)
-- Gestão para fisioterapia (em desenvolvimento): pacientes, agenda, tratamentos com contagem de sessões e mapa corporal 3D
-- Agentes de IA, automações, integrações entre sistemas, aplicações e dashboards
-- Apresentação breve e contato
+- Atendimento no WhatsApp com agentes de IA (destaque)
+- Automação de rotinas, CRM com WhatsApp, integrações, e sistemas e painéis sob medida
+- Como funciona, perguntas frequentes, apresentação e contato
 
-A Sapientia, o jogo e o app de fisioterapia são aplicações separadas, com repositório e deploy próprios. Este repositório contém apenas a landing.
+Em 22/12/2026 saíram da página a Sapientia, o Malassombro e o app de fisioterapia, que estão pausados ou encerrados, e o Controle de Finanças, que não está sendo divulgado.
 
 ## Tecnologias do site
 
@@ -39,7 +35,7 @@ O repositório está conectado à Vercel (projeto `portfolio-david`). Cada push 
 
 ## Estrutura
 
-- `index.html` — conteúdo da página, metadados de SEO, dados estruturados (Person e WebSite) e a arte do hero em SVG inline (fluxos de automação)
+- `index.html` — conteúdo da página, metadados de SEO, dados estruturados (Person, WebSite e Service) e a arte do hero em SVG inline (fluxos de automação)
 - `style.css` — estilos, incluindo a animação dos pulsos da arte
 - `script.js` — menu mobile e animações de entrada
 - `og-image.jpg` — imagem de compartilhamento (1200×630) com a mesma arte do hero
